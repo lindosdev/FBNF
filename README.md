@@ -17,7 +17,6 @@ E:	2	J:	9	O:	13	T:	25	Y:	3
 TOTAL: 547 + 277 (Guitar) = 824
 
 Version 15 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
-	
 	TODO: Delete Classic Mac files with over 52 characters per line.
 	TODO: Verify DOS files in RHIDE.
 	
@@ -30,7 +29,6 @@ Version 15 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	Brac, 6 string G3 G3 D4 D4 A4 A4
 
 Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
-
 	Braguinha D4 G4 B4 D5
 	Bugarija, 5 string (Standard/common) G2•B2•D3•G3 G3
 	Bugarija, 5 string (Alternative 1) D2•F♯2•A2•D3 D3
@@ -38,6 +36,24 @@ Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	Bugarija, 6 string (Standard/common) G2•B2•D3 D3•G3 G3
 	Bugarija, 6 string (Alternative 1) D2•F♯2•A2 A2•D3 D3
 	Bugarija, 6 string (Alternative 2) E2•G♯2•B2 B2•E3 E3
+	
+Version 17 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
+	Cak D 5 D5 • G4 • B 4
+	Cavaquinho (Standard/common) D4 G4 B4 D5
+	Cavaquinho (Guitar) D4 G4 B4 E5
+	Cavaquinho (Alternative 1) G4 C5 B4 D5
+	Cavaquinho (Alternative 2) A4 A4 C♯5 E5
+	Čelovič, 4 string E2 A2 D3 G3
+	Čelovič, Farkas D2•G2•C3 C3•G3 G3
+	
+Version 18 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
+	Cetera (Standard/common) C3 C3•D3 D3•E ♭ 3 E ♭ 3•F3 F3•G3 G3•G3 G3•D4 D4•G4 G4
+	Cetera (Renaissance) G2 G2•A2 A2•C3 C3•D3 D3•A3 A3•G3 G3•D4 D4•E4 E4
+	Chanzy (Standard/common) F 2 C3 F 3
+	Chanzy (Alternative 1) D 2 A2 D 3
+	Chanzy (Alternative 2) C 2 G2 C 3
+	Chapey F 3 F3 • B 3
+
 
 Attribution-NonCommercial 4.0 International
 
