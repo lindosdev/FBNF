@@ -5,15 +5,16 @@ Fretboard Notes & Frequencies
      Program Development has stopped for a while. I will be focusing on the book for
      the forseeable future.
 
-Average file size: 170KB
+Average file size: 170KB (w/Linux LE)
+TOTAL: 136.79MB (w/Linux LE)
 
-Total Tunings (approximate):
+Tunings (approximate):
 A:	10	F:	9	K:	21	P:	14	U:	13	Z:	13
 B:	73  G:	61	L:	23	Q:	2	V:	27	
 C:	61  H:	19	M:	17	R:	32	W:	10
 D:	54  I:	5	N:	3	S:	25	X:	3
 E:	2	J:	9	O:	13	T:	25	Y:	3
-TOTAL: 547
+TOTAL: 547 + 277 (Guitar) = 824
 
 Version 15 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	
@@ -24,8 +25,8 @@ Version 15 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	Banjo, Plectrum (Chicago Tuning) D3 G3 B3 E4 (DONE)
 	Baryton (Bowed rank) A1 D2 G3 C3 E3 A3 D4 (DONE)
 	Baryton (Plucked rank) A2 D3 E3 F#3 G3 A3 B3 C#3 D4 E4 (DONE)
-	Brac, 5 string (Standard/Common) E3 A3 D4 G4 G4 (WIP)
-	Brac, 5 string (Alternate) (F#3 B3 E4 A4 A4
+	Brac, 5 string (Standard/Common) E3 A3 D4 G4 G4 (DONE)
+	Brac, 5 string (Alternate) (F#3 B3 E4 A4 A4 (WIP)
 	Brac, 6 string G3 G3 D4 D4 A4 A4
 
 Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
@@ -37,8 +38,6 @@ Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	Bugarija, 6 string (Standard/common) G2•B2•D3 D3•G3 G3
 	Bugarija, 6 string (Alternative 1) D2•F♯2•A2 A2•D3 D3
 	Bugarija, 6 string (Alternative 2) E2•G♯2•B2 B2•E3 E3
-
-
 
 Attribution-NonCommercial 4.0 International
 
