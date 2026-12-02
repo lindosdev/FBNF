@@ -10,12 +10,12 @@ Fretboard Notes and Frequencies
 
 NOTE: In this book/program 440hz is A6, not A4
 
-Brac, 5 string (Alternate) (F#3 B3 E4 A4 A4 (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
+Brac, 5 string (Alternate)
 
 STANDARD TUNING
 S   1               2               3               4               5
 
-0   XX   XX         XX   XX         XX   XX         XX   XX         XX   XX
+0   F#4   184.9972  B5   246.9417   E5   329.6276   A6   440        A6   440
 1   
 2   
 3   
