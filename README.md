@@ -1,9 +1,6 @@
 Fretboard Notes & Frequencies
 
-     DEVELOPMENT ROADMAP
-     
-     Program Development has stopped for a while. I will be focusing on the book for
-     the forseeable future.
+DEVELOPMENT ROADMAP
 
 Average file size: 170KB (w/Linux LE)
 TOTAL: 136.79MB (w/Linux LE)
