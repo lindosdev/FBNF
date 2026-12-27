@@ -13,19 +13,6 @@ D:	54  I:	5	N:	3	S:	25	X:	3
 E:	2	J:	9	O:	13	T:	25	Y:	3
 TOTAL: 547 + 277 (Guitar) = 824
 
-Version 15 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
-	TODO: Delete Classic Mac files with over 52 characters per line.
-	TODO: Verify DOS files in RHIDE.
-	TODO: Prep files for release.
-	
-	Banjo, Plectrum C3 G3 B3 D (DONE)
-	Banjo, Plectrum (Chicago Tuning) D3 G3 B3 E4 (DONE)
-	Baryton (Bowed rank) A1 D2 G3 C3 E3 A3 D4 (DONE)
-	Baryton (Plucked rank) A2 D3 E3 F#3 G3 A3 B3 C#3 D4 E4 (DONE)
-	Brac, 5 string (Standard/Common) E3 A3 D4 G4 G4 (DONE)
-	Brac, 5 string (Alternate) (F#3 B3 E4 A4 A4 (DONE)
-	Brac, 6 string G3 G3 D4 D4 A4 A4 (DONE)
-
 Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
 	Braguinha D4 G4 B4 D5
 	Bugarija, 5 string (Standard/common) G2•B2•D3•G3 G3
