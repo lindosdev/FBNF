@@ -13,8 +13,13 @@ D:	54  I:	5	N:	3	S:	25	X:	3
 E:	2	J:	9	O:	13	T:	25	Y:	3
 TOTAL: 547 + 277 (Guitar) = 824
 
+	TODO: Delete Classic Mac files with over 52 characters per line.
+	TODO: Verify DOS files in RHIDE.
+	TODO: Prep files for release.
+	TODO: Change line endings in Chart.txt in package template.
+
 Version 16 (BOOK) (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
-	Braguinha D4 G4 B4 D5
+	Braguinha D4 G4 B4 D5 (WIP)
 	Bugarija, 5 string (Standard/common) G2•B2•D3•G3 G3
 	Bugarija, 5 string (Alternative 1) D2•F♯2•A2•D3 D3
 	Bugarija, 5 string (Alternative 2) E2•G♯2•B2•E3 E3
