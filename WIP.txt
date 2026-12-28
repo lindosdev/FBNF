@@ -10,12 +10,12 @@ Fretboard Notes and Frequencies
 
 NOTE: In this book/program 440hz is A6, not A4
 
-Braguinha D4 G4 B4 D5 (TUNINGS NOT YET CONVERTED TO REFERENCE CHART)
+Braguinha
 
 Standard Tuning
 S   1              2              3              4
 
-0   XX   XX        XX   XX        XX   XX        XX   XX
+0   D5  293.6648   G5   391.9954  B6   493.8833  D6   587.3295
 1
 2
 3
